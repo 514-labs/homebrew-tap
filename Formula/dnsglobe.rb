@@ -1,25 +1,25 @@
 class Dnsglobe < Formula
   desc "Global DNS propagation checker TUI — watch a DNS record propagate across 34 public resolvers worldwide, on a world map in your terminal"
   homepage "https://github.com/514-labs/dnsglobe"
-  version "0.5.0"
+  version "0.5.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/514-labs/dnsglobe/releases/download/v0.5.0/dnsglobe-aarch64-apple-darwin.tar.xz"
-      sha256 "a3a9d9e19f5457c46e49fa706e6540df42fff6b174e4df2bdf1c83d59caf39dc"
+      url "https://github.com/514-labs/dnsglobe/releases/download/v0.5.1/dnsglobe-aarch64-apple-darwin.tar.xz"
+      sha256 "53a39493c3f64a181cb453ad0269aaae29f1af695e4832b4a5ca101f78138929"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/514-labs/dnsglobe/releases/download/v0.5.0/dnsglobe-x86_64-apple-darwin.tar.xz"
-      sha256 "4202ddf0fc37ee9a6889f33e495bc317197ed33cb37cedb604f2155faee6ed9b"
+      url "https://github.com/514-labs/dnsglobe/releases/download/v0.5.1/dnsglobe-x86_64-apple-darwin.tar.xz"
+      sha256 "7cab02d087c7fb7db837b78eac267a1a30e301d029f6c4d31797b03d28990e6f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/514-labs/dnsglobe/releases/download/v0.5.0/dnsglobe-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "95d3ad8e343fe8e4d34ab8b7a78dc42f2a9ff950ae141852f718314a6c3c717b"
+      url "https://github.com/514-labs/dnsglobe/releases/download/v0.5.1/dnsglobe-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "6ad398aebcae7f2dd94c3f262d2f1d437110451b414de9280ddb4e565a600753"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/514-labs/dnsglobe/releases/download/v0.5.0/dnsglobe-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b2b293972463deee845ffd7c1c1217eff645bfd5f7ec549d99ba830dc4c0b598"
+      url "https://github.com/514-labs/dnsglobe/releases/download/v0.5.1/dnsglobe-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7bbeb6b75dd00c68142c968c1484407264dd65660714b4a77e5a843eb17cef92"
     end
   end
   license "MIT"
@@ -48,10 +48,18 @@ class Dnsglobe < Formula
   end
 
   def install
-    bin.install "dnsglobe" if OS.mac? && Hardware::CPU.arm?
-    bin.install "dnsglobe" if OS.mac? && Hardware::CPU.intel?
-    bin.install "dnsglobe" if OS.linux? && Hardware::CPU.arm?
-    bin.install "dnsglobe" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "dnsglobe"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "dnsglobe"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "dnsglobe"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "dnsglobe"
+    end
 
     install_binary_aliases!
 
