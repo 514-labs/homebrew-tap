@@ -14,29 +14,29 @@
 class Axp < Formula
   desc "CLI for the 514 agent-experience platform"
   homepage "https://514.ax"
-  version "0.5.1812-rp"
+  version "0.5.1813-rp"
 
   on_macos do
     on_arm do
-      url "https://download.514.ax/stable/0.5.1812-rp/aarch64-apple-darwin/axp.tar.gz"
-      sha256 "007af4f19499a4903dbf3e9ca1d98f91d8fee44f3c61a592da75a769d337cf60"
+      url "https://download.514.ax/stable/0.5.1813-rp/aarch64-apple-darwin/axp.tar.gz"
+      sha256 "b05c7a64958ae667f744a2ab5c598de053548ec715d97d383a21c81219c653c8"
     end
 
     on_intel do
-      url "https://download.514.ax/stable/0.5.1812-rp/x86_64-apple-darwin/axp.tar.gz"
-      sha256 "bfabcc6dc85276e2b3c49518a9424b06f5191e19bfb775a194fbd7588af38519"
+      url "https://download.514.ax/stable/0.5.1813-rp/x86_64-apple-darwin/axp.tar.gz"
+      sha256 "9b694d70e18202ff8339b448b75abe872b782c36b038a333b15a91eeb858cb25"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://download.514.ax/stable/0.5.1812-rp/aarch64-unknown-linux-gnu/axp.tar.gz"
-      sha256 "f363266e4f3a9f89431e00bfa0fadb0485c7c12f84c974029c73a90b5eb5680b"
+      url "https://download.514.ax/stable/0.5.1813-rp/aarch64-unknown-linux-gnu/axp.tar.gz"
+      sha256 "8220a52f214192265646f580d463da494cb85a137a03acf9621d23a99f69e031"
     end
 
     on_intel do
-      url "https://download.514.ax/stable/0.5.1812-rp/x86_64-unknown-linux-gnu/axp.tar.gz"
-      sha256 "cf6a39062d7c2a974279f714a48e2d005012a0e1611d61614ba25dc75013df3c"
+      url "https://download.514.ax/stable/0.5.1813-rp/x86_64-unknown-linux-gnu/axp.tar.gz"
+      sha256 "ed1996a82b5a3fa50c48d722f9bb59d77066cef4f62cf082a26bdda392e3229f"
     end
   end
 
