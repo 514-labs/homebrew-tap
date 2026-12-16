@@ -10,29 +10,29 @@
 class Ax < Formula
   desc "CLI for the 514 agent-experience platform"
   homepage "https://514.ax"
-  version "0.5.1900-rp"
+  version "0.5.1901-rp"
 
   on_macos do
     on_arm do
-      url "https://download.514.ax/stable/0.5.1900-rp/aarch64-apple-darwin/ax.tar.gz"
-      sha256 "ad87fdaa305364a7f982827f2e779ef70e99378a37fad71dc6d7adfeec8bd35d"
+      url "https://download.514.ax/stable/0.5.1901-rp/aarch64-apple-darwin/ax.tar.gz"
+      sha256 "5c6ba7f253c2c1f27a30c3799146eeada195d8b878e5c541870e33ae9be3d4bb"
     end
 
     on_intel do
-      url "https://download.514.ax/stable/0.5.1900-rp/x86_64-apple-darwin/ax.tar.gz"
-      sha256 "aeca5f85d76f43384bf4b9788f386ed48c7151147beec0d826cacd852bf8c4bb"
+      url "https://download.514.ax/stable/0.5.1901-rp/x86_64-apple-darwin/ax.tar.gz"
+      sha256 "5d4cdcbf1db852e6a3a89be20ec9af0ad1c17eaff07dfce00f0327204b102c2b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://download.514.ax/stable/0.5.1900-rp/aarch64-unknown-linux-gnu/ax.tar.gz"
-      sha256 "e1ddaa417a9c62fedebc1ad13b895d48e6187736d40e97defd2cd1841cc87174"
+      url "https://download.514.ax/stable/0.5.1901-rp/aarch64-unknown-linux-gnu/ax.tar.gz"
+      sha256 "75225e1665326d30c9d69e33825a807a5ac4bf69e5cbe475392a499156913f45"
     end
 
     on_intel do
-      url "https://download.514.ax/stable/0.5.1900-rp/x86_64-unknown-linux-gnu/ax.tar.gz"
-      sha256 "5fa562d7a9d33655d0b3e4fcd4dfee0430c9b150d377164fb103d5ba4ed60b17"
+      url "https://download.514.ax/stable/0.5.1901-rp/x86_64-unknown-linux-gnu/ax.tar.gz"
+      sha256 "7ab10ffd51b4880093bb5a3a0ed2e1a33325326a414af812f4c10a9c7e225d42"
     end
   end
 
